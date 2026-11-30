@@ -926,6 +926,18 @@
       "words": 4097,
       "minutes": 16,
       "status": "published"
+    },
+    {
+      "id": "ch-78",
+      "number": 78,
+      "n": 78,
+      "title": "Book 3 notes: the tech audit",
+      "file": "chapters/chapter-78.html",
+      "slug": "chapter-78",
+      "date": "2026-11-30",
+      "words": 1995,
+      "minutes": 8,
+      "status": "published"
     }
   ]
 }
