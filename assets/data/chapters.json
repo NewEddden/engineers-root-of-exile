@@ -914,6 +914,18 @@
       "words": 6174,
       "minutes": 25,
       "status": "published"
+    },
+    {
+      "id": "ch-77",
+      "number": 77,
+      "n": 77,
+      "title": "Book 5: The Right to Refuse (full synopsis)",
+      "file": "chapters/chapter-77.html",
+      "slug": "chapter-77",
+      "date": "2026-11-29",
+      "words": 4097,
+      "minutes": 16,
+      "status": "published"
     }
   ]
 }
