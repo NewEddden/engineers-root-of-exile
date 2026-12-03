@@ -1,0 +1,19 @@
+{
+  "_note": "Batch site shelf. Same shape as the main site's books.json, but one book: every batch synopsis and draft chapter in chapters.json. Volumes group the list by what each entry is (chapter numbers are the site's list positions, from/to inclusive). When new batches are added to chapters.json, widen the matching range or add a volume.",
+  "books": [
+    {
+      "n": 1,
+      "label": "Batches",
+      "numeral": "I",
+      "status": "published",
+      "data": "assets/data/chapters.json",
+      "dir": "chapters/",
+      "volumes": [
+        { "n": 1, "numeral": "I", "title": "Book 2 Batches", "from": 1, "to": 19 },
+        { "n": 2, "numeral": "II", "title": "Book 3 Batches", "from": 20, "to": 40 },
+        { "n": 3, "numeral": "III", "title": "Book 4 and Book 5", "from": 41, "to": 42 },
+        { "n": 4, "numeral": "IV", "title": "Book 2 Chapters", "from": 43, "to": 79 }
+      ]
+    }
+  ]
+}
