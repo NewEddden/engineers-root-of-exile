@@ -46,8 +46,8 @@
       "title": "Book 2, Batch 4: Named",
       "file": "chapters/chapter-04.html",
       "slug": "chapter-04",
-      "date": "2026-11-24",
-      "words": 7521,
+      "date": "2026-12-03",
+      "words": 7563,
       "minutes": 30,
       "status": "published"
     },
@@ -58,8 +58,8 @@
       "title": "Book 2, Batch 5: The Door",
       "file": "chapters/chapter-05.html",
       "slug": "chapter-05",
-      "date": "2026-11-24",
-      "words": 8126,
+      "date": "2026-12-03",
+      "words": 8308,
       "minutes": 33,
       "status": "published"
     },
@@ -70,9 +70,9 @@
       "title": "Book 2, Batch 6: Downwind",
       "file": "chapters/chapter-06.html",
       "slug": "chapter-06",
-      "date": "2026-11-24",
-      "words": 5759,
-      "minutes": 23,
+      "date": "2026-12-03",
+      "words": 6120,
+      "minutes": 24,
       "status": "published"
     },
     {
@@ -82,9 +82,9 @@
       "title": "Book 2, Batch 7: Five Knocks",
       "file": "chapters/chapter-07.html",
       "slug": "chapter-07",
-      "date": "2026-11-24",
-      "words": 4606,
-      "minutes": 18,
+      "date": "2026-12-03",
+      "words": 5020,
+      "minutes": 20,
       "status": "published"
     },
     {
@@ -94,9 +94,9 @@
       "title": "Book 2, Batch 8: The Mark",
       "file": "chapters/chapter-08.html",
       "slug": "chapter-08",
-      "date": "2026-11-24",
-      "words": 6109,
-      "minutes": 24,
+      "date": "2026-12-03",
+      "words": 6817,
+      "minutes": 27,
       "status": "published"
     },
     {
@@ -106,9 +106,9 @@
       "title": "Book 2, Batch 9: Two out of Three",
       "file": "chapters/chapter-09.html",
       "slug": "chapter-09",
-      "date": "2026-11-24",
-      "words": 6310,
-      "minutes": 25,
+      "date": "2026-12-03",
+      "words": 6437,
+      "minutes": 26,
       "status": "published"
     },
     {
@@ -142,9 +142,9 @@
       "title": "Book 2, Batch 12: The Falling Sky",
       "file": "chapters/chapter-12.html",
       "slug": "chapter-12",
-      "date": "2026-11-24",
-      "words": 5377,
-      "minutes": 22,
+      "date": "2026-12-03",
+      "words": 5626,
+      "minutes": 23,
       "status": "published"
     },
     {
@@ -154,9 +154,9 @@
       "title": "Book 2, Batch 13: The Returning Current",
       "file": "chapters/chapter-13.html",
       "slug": "chapter-13",
-      "date": "2026-11-24",
-      "words": 6963,
-      "minutes": 28,
+      "date": "2026-12-03",
+      "words": 8011,
+      "minutes": 32,
       "status": "published"
     },
     {
@@ -178,9 +178,9 @@
       "title": "Book 2, Batch 15: Colder Than the Listening",
       "file": "chapters/chapter-15.html",
       "slug": "chapter-15",
-      "date": "2026-11-24",
-      "words": 8373,
-      "minutes": 33,
+      "date": "2026-12-03",
+      "words": 8400,
+      "minutes": 34,
       "status": "published"
     },
     {
@@ -202,9 +202,9 @@
       "title": "Book 2, Batch 17: The Reckoning",
       "file": "chapters/chapter-17.html",
       "slug": "chapter-17",
-      "date": "2026-11-24",
-      "words": 11974,
-      "minutes": 48,
+      "date": "2026-12-03",
+      "words": 12357,
+      "minutes": 49,
       "status": "published"
     },
     {
@@ -214,8 +214,8 @@
       "title": "Book 2, Batch 18: The Isle",
       "file": "chapters/chapter-18.html",
       "slug": "chapter-18",
-      "date": "2026-11-24",
-      "words": 7637,
+      "date": "2026-12-03",
+      "words": 7745,
       "minutes": 31,
       "status": "published"
     },
@@ -238,9 +238,9 @@
       "title": "Book 3, Batch 1: Middle Ground",
       "file": "chapters/chapter-20.html",
       "slug": "chapter-20",
-      "date": "2026-11-24",
-      "words": 6768,
-      "minutes": 27,
+      "date": "2026-12-03",
+      "words": 6891,
+      "minutes": 28,
       "status": "published"
     },
     {
@@ -250,9 +250,9 @@
       "title": "Book 3, Batch 2: Drift",
       "file": "chapters/chapter-21.html",
       "slug": "chapter-21",
-      "date": "2026-11-24",
-      "words": 7858,
-      "minutes": 31,
+      "date": "2026-12-03",
+      "words": 7998,
+      "minutes": 32,
       "status": "published"
     },
     {
@@ -262,9 +262,9 @@
       "title": "Book 3, Batch 3: Struck",
       "file": "chapters/chapter-22.html",
       "slug": "chapter-22",
-      "date": "2026-11-24",
-      "words": 7760,
-      "minutes": 31,
+      "date": "2026-12-03",
+      "words": 7883,
+      "minutes": 32,
       "status": "published"
     },
     {
@@ -274,9 +274,9 @@
       "title": "Book 3, Batch 4: Ninety Days",
       "file": "chapters/chapter-23.html",
       "slug": "chapter-23",
-      "date": "2026-11-24",
-      "words": 6449,
-      "minutes": 26,
+      "date": "2026-12-03",
+      "words": 6674,
+      "minutes": 27,
       "status": "published"
     },
     {
@@ -286,8 +286,8 @@
       "title": "Book 3, Batch 5: Where's My Wife",
       "file": "chapters/chapter-24.html",
       "slug": "chapter-24",
-      "date": "2026-11-24",
-      "words": 8923,
+      "date": "2026-12-03",
+      "words": 9120,
       "minutes": 36,
       "status": "published"
     },
@@ -298,9 +298,9 @@
       "title": "Book 3, Batch 6: The Courts",
       "file": "chapters/chapter-25.html",
       "slug": "chapter-25",
-      "date": "2026-11-24",
-      "words": 5139,
-      "minutes": 21,
+      "date": "2026-12-03",
+      "words": 5557,
+      "minutes": 22,
       "status": "published"
     },
     {
@@ -310,9 +310,9 @@
       "title": "Book 3, Batch 7: The Year They Have",
       "file": "chapters/chapter-26.html",
       "slug": "chapter-26",
-      "date": "2026-12-02",
-      "words": 7188,
-      "minutes": 29,
+      "date": "2026-12-03",
+      "words": 7536,
+      "minutes": 30,
       "status": "published"
     },
     {
@@ -322,9 +322,9 @@
       "title": "Book 3, Batch 8: Older Than the Kingdom",
       "file": "chapters/chapter-27.html",
       "slug": "chapter-27",
-      "date": "2026-12-02",
-      "words": 4199,
-      "minutes": 17,
+      "date": "2026-12-03",
+      "words": 4556,
+      "minutes": 18,
       "status": "published"
     },
     {
@@ -334,9 +334,9 @@
       "title": "Book 3, Batch 9: With",
       "file": "chapters/chapter-28.html",
       "slug": "chapter-28",
-      "date": "2026-12-02",
-      "words": 5353,
-      "minutes": 21,
+      "date": "2026-12-03",
+      "words": 6063,
+      "minutes": 24,
       "status": "published"
     },
     {
@@ -346,9 +346,9 @@
       "title": "Book 3, Batch 10: Needs",
       "file": "chapters/chapter-29.html",
       "slug": "chapter-29",
-      "date": "2026-12-02",
-      "words": 5075,
-      "minutes": 20,
+      "date": "2026-12-03",
+      "words": 5376,
+      "minutes": 22,
       "status": "published"
     },
     {
@@ -358,9 +358,9 @@
       "title": "Book 3, Batch 11: Dates",
       "file": "chapters/chapter-30.html",
       "slug": "chapter-30",
-      "date": "2026-12-02",
-      "words": 7013,
-      "minutes": 28,
+      "date": "2026-12-03",
+      "words": 7782,
+      "minutes": 31,
       "status": "published"
     },
     {
@@ -370,9 +370,9 @@
       "title": "Book 3, Batch 12: Blood",
       "file": "chapters/chapter-31.html",
       "slug": "chapter-31",
-      "date": "2026-12-02",
-      "words": 6262,
-      "minutes": 25,
+      "date": "2026-12-03",
+      "words": 6704,
+      "minutes": 27,
       "status": "published"
     },
     {
@@ -382,9 +382,9 @@
       "title": "Book 3, Batch 13: The Gathering",
       "file": "chapters/chapter-32.html",
       "slug": "chapter-32",
-      "date": "2026-11-24",
-      "words": 5552,
-      "minutes": 22,
+      "date": "2026-12-03",
+      "words": 5998,
+      "minutes": 24,
       "status": "published"
     },
     {
@@ -394,9 +394,9 @@
       "title": "Book 3, Batch 14: The Shortest Line",
       "file": "chapters/chapter-33.html",
       "slug": "chapter-33",
-      "date": "2026-12-02",
-      "words": 9818,
-      "minutes": 39,
+      "date": "2026-12-03",
+      "words": 10454,
+      "minutes": 42,
       "status": "published"
     },
     {
@@ -406,9 +406,9 @@
       "title": "Book 3, Batch 15: The Everywhere Night",
       "file": "chapters/chapter-34.html",
       "slug": "chapter-34",
-      "date": "2026-12-02",
-      "words": 4971,
-      "minutes": 20,
+      "date": "2026-12-03",
+      "words": 5912,
+      "minutes": 24,
       "status": "published"
     },
     {
@@ -418,8 +418,8 @@
       "title": "Book 3, Batch 16: The Vault",
       "file": "chapters/chapter-35.html",
       "slug": "chapter-35",
-      "date": "2026-11-24",
-      "words": 3128,
+      "date": "2026-12-03",
+      "words": 3185,
       "minutes": 13,
       "status": "published"
     },
@@ -430,8 +430,8 @@
       "title": "Book 3, Batch 17: The Crypt",
       "file": "chapters/chapter-36.html",
       "slug": "chapter-36",
-      "date": "2026-11-24",
-      "words": 1928,
+      "date": "2026-12-03",
+      "words": 2080,
       "minutes": 8,
       "status": "published"
     },
@@ -442,9 +442,9 @@
       "title": "Book 3, Batch 18: The Year in the Room",
       "file": "chapters/chapter-37.html",
       "slug": "chapter-37",
-      "date": "2026-12-01",
-      "words": 3953,
-      "minutes": 16,
+      "date": "2026-12-03",
+      "words": 4231,
+      "minutes": 17,
       "status": "published"
     },
     {
@@ -454,9 +454,9 @@
       "title": "Book 3, Batch 19: Whole",
       "file": "chapters/chapter-38.html",
       "slug": "chapter-38",
-      "date": "2026-12-02",
-      "words": 3143,
-      "minutes": 13,
+      "date": "2026-12-03",
+      "words": 3623,
+      "minutes": 14,
       "status": "published"
     },
     {
@@ -466,9 +466,9 @@
       "title": "Book 3, Batch 20: The Line Going Up",
       "file": "chapters/chapter-39.html",
       "slug": "chapter-39",
-      "date": "2026-12-02",
-      "words": 3232,
-      "minutes": 13,
+      "date": "2026-12-03",
+      "words": 3546,
+      "minutes": 14,
       "status": "published"
     },
     {
