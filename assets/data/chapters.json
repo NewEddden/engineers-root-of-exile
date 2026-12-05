@@ -190,8 +190,8 @@
       "title": "Book 2, Batch 16: Sunday",
       "file": "chapters/chapter-16.html",
       "slug": "chapter-16",
-      "date": "2026-11-24",
-      "words": 9130,
+      "date": "2026-12-05",
+      "words": 9173,
       "minutes": 37,
       "status": "published"
     },
@@ -202,9 +202,9 @@
       "title": "Book 2, Batch 17: The Reckoning",
       "file": "chapters/chapter-17.html",
       "slug": "chapter-17",
-      "date": "2026-12-03",
-      "words": 12357,
-      "minutes": 49,
+      "date": "2026-12-05",
+      "words": 12461,
+      "minutes": 50,
       "status": "published"
     },
     {
@@ -406,8 +406,8 @@
       "title": "Book 3, Batch 15: The Everywhere Night",
       "file": "chapters/chapter-34.html",
       "slug": "chapter-34",
-      "date": "2026-12-03",
-      "words": 5912,
+      "date": "2026-12-05",
+      "words": 5950,
       "minutes": 24,
       "status": "published"
     },
