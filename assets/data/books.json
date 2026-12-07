@@ -11,9 +11,9 @@
       "volumes": [
         { "n": 1, "numeral": "I", "title": "Book 2 Batches", "from": 1, "to": 19 },
         { "n": 2, "numeral": "II", "title": "Book 3 Batches", "from": 20, "to": 40 },
-        { "n": 3, "numeral": "III", "title": "Book 4 Batches", "from": 41, "to": 44 },
-        { "n": 4, "numeral": "IV", "title": "Book 5 Synopsis", "from": 45, "to": 45 },
-        { "n": 5, "numeral": "V", "title": "Book 2 Chapters", "from": 46, "to": 82 }
+        { "n": 3, "numeral": "III", "title": "Book 4 Batches", "from": 41, "to": 45 },
+        { "n": 4, "numeral": "IV", "title": "Book 5 Synopsis", "from": 46, "to": 46 },
+        { "n": 5, "numeral": "V", "title": "Book 2 Chapters", "from": 47, "to": 83 }
       ]
     }
   ]
