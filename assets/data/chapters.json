@@ -1070,6 +1070,30 @@
       "words": 6174,
       "minutes": 25,
       "status": "published"
+    },
+    {
+      "id": "ch-90",
+      "number": 90,
+      "n": 90,
+      "title": "Book 1 (New Attempt), Batch 1: One Settler",
+      "file": "chapters/chapter-90.html",
+      "slug": "chapter-90",
+      "date": "2026-12-14",
+      "words": 2814,
+      "minutes": 11,
+      "status": "published"
+    },
+    {
+      "id": "ch-91",
+      "number": 91,
+      "n": 91,
+      "title": "Book 1 (New Attempt), Batch 2: The Walled Barony",
+      "file": "chapters/chapter-91.html",
+      "slug": "chapter-91",
+      "date": "2026-12-14",
+      "words": 3656,
+      "minutes": 15,
+      "status": "published"
     }
   ]
 }
